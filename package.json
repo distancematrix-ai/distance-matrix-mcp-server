@@ -1,0 +1,71 @@
+{
+  "name": "@distancematrix/mcp-server",
+  "version": "0.2.0",
+  "description": "Official MCP server for Distancematrix.ai: distance matrix, travel time, geocoding and reverse geocoding tools for AI agents.",
+  "license": "MIT",
+  "author": "Distancematrix.ai",
+  "homepage": "https://distancematrix.ai/?utm_source=mcp&utm_medium=npm",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/distancematrix-ai/distance-matrix-mcp-server.git"
+  },
+  "bugs": "https://github.com/distancematrix-ai/distance-matrix-mcp-server/issues",
+  "type": "module",
+  "bin": {
+    "mcp-server": "dist/stdio.js",
+    "distancematrix-mcp": "dist/stdio.js",
+    "distancematrix-mcp-http": "dist/http.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "distancematrix",
+    "distance-matrix",
+    "travel-time",
+    "routing",
+    "geocoding",
+    "reverse-geocoding",
+    "logistics"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "vitest run",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "lint": "oxlint --type-aware --deny-warnings src test",
+    "start": "node dist/stdio.js",
+    "start:http": "node dist/http.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^26.6.6",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2008",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

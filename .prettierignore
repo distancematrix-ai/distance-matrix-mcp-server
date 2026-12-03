@@ -1,0 +1,6 @@
+dist
+build
+release
+package-lock.json
+# Kept verbatim.
+test/tool-selection-prompts.md

@@ -1,0 +1,54 @@
+{
+  "manifest_version": "0.2",
+  "name": "distancematrix",
+  "display_name": "Distancematrix.ai",
+  "version": "$VERSION",
+  "description": "Travel times, distances and geocoding from Distancematrix.ai.",
+  "long_description": "Distance matrices with live traffic for delivery ETAs, courier assignment and nearest-location lookups, single A-to-B travel times, geocoding and reverse geocoding. Requires a Distancematrix.ai API key.",
+  "author": {
+    "name": "Distancematrix.ai",
+    "url": "https://distancematrix.ai/?utm_source=mcp&utm_medium=mcpb"
+  },
+  "homepage": "https://distancematrix.ai/?utm_source=mcp&utm_medium=mcpb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/distancematrix-ai/distance-matrix-mcp-server"
+  },
+  "support": "https://github.com/distancematrix-ai/distance-matrix-mcp-server/issues",
+  "privacy_policies": ["https://distancematrix.ai/privacy"],
+  "license": "MIT",
+  "keywords": ["distance matrix", "travel time", "geocoding", "logistics", "routing"],
+  "server": {
+    "type": "node",
+    "entry_point": "dist/stdio.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/stdio.js"],
+      "env": {
+        "DISTANCEMATRIX_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Distancematrix.ai API key",
+      "description": "Sign in or create a free account at https://account.distancematrix.ai/login/?utm_source=mcp&utm_medium=mcpb and copy the key from the dashboard.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "tools": [
+    {
+      "name": "distance_matrix",
+      "description": "Travel time and distance between many origins and many destinations, with live traffic."
+    },
+    { "name": "travel_time", "description": "Travel time and distance for one trip from A to B." },
+    { "name": "geocode", "description": "Address or place name to coordinates and a normalized address." },
+    { "name": "reverse_geocode", "description": "Coordinates to the nearest address." }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=22.12.0" }
+  }
+}
