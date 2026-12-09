@@ -76,8 +76,6 @@ jobs:
             exit 0
           fi
           npm publish ./*.tgz --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   github-release:
     needs: [build, npm]
