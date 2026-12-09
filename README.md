@@ -37,14 +37,14 @@ From everyday location queries to large-scale logistics and delivery operations,
 
 ## Install
 
-The server runs on your computer (`npx -y @distancematrix/mcp-server`) and reads the key from an environment variable. The `npx` setups need Node.js 22.12 or newer.
+The server runs on your computer (`npx -y @distancematrix-ai/mcp-server`) and reads the key from an environment variable. The `npx` setups need Node.js 22.12 or newer.
 
 Replace `YOUR_API_KEY` with your key in every example.
 
 ### One click
 
-- **Cursor:** [Install in Cursor](https://cursor.com/install-mcp?name=distancematrix&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBkaXN0YW5jZW1hdHJpeC9tY3Atc2VydmVyIl0sImVudiI6eyJESVNUQU5DRU1BVFJJWF9BUElfS0VZIjoiWU9VUl9BUElfS0VZIn19)
-- **VS Code:** [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522distancematrix%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522-y%2522%252C%2522%2540distancematrix%252Fmcp-server%2522%255D%252C%2522env%2522%253A%257B%2522DISTANCEMATRIX_API_KEY%2522%253A%2522YOUR_API_KEY%2522%257D%257D)
+- **Cursor:** [Install in Cursor](https://cursor.com/install-mcp?name=distancematrix&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBkaXN0YW5jZW1hdHJpeC1haS9tY3Atc2VydmVyIl0sImVudiI6eyJESVNUQU5DRU1BVFJJWF9BUElfS0VZIjoiWU9VUl9BUElfS0VZIn19)
+- **VS Code:** [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522distancematrix%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522-y%2522%252C%2522%2540distancematrix-ai%252Fmcp-server%2522%255D%252C%2522env%2522%253A%257B%2522DISTANCEMATRIX_API_KEY%2522%253A%2522YOUR_API_KEY%2522%257D%257D)
 
 The links install a config with a `YOUR_API_KEY` placeholder; replace it with your key after installing.
 
@@ -59,7 +59,7 @@ The links install a config with a `YOUR_API_KEY` placeholder; replace it with yo
   "mcpServers": {
     "distancematrix": {
       "command": "npx",
-      "args": ["-y", "@distancematrix/mcp-server"],
+      "args": ["-y", "@distancematrix-ai/mcp-server"],
       "env": { "DISTANCEMATRIX_API_KEY": "YOUR_API_KEY" }
     }
   }
@@ -69,7 +69,7 @@ The links install a config with a `YOUR_API_KEY` placeholder; replace it with yo
 ### Claude Code
 
 ```sh
-claude mcp add distancematrix --env DISTANCEMATRIX_API_KEY=YOUR_API_KEY -- npx -y @distancematrix/mcp-server
+claude mcp add distancematrix --env DISTANCEMATRIX_API_KEY=YOUR_API_KEY -- npx -y @distancematrix-ai/mcp-server
 ```
 
 ### Cursor
@@ -81,7 +81,7 @@ claude mcp add distancematrix --env DISTANCEMATRIX_API_KEY=YOUR_API_KEY -- npx -
   "mcpServers": {
     "distancematrix": {
       "command": "npx",
-      "args": ["-y", "@distancematrix/mcp-server"],
+      "args": ["-y", "@distancematrix-ai/mcp-server"],
       "env": { "DISTANCEMATRIX_API_KEY": "YOUR_API_KEY" }
     }
   }
@@ -98,7 +98,7 @@ claude mcp add distancematrix --env DISTANCEMATRIX_API_KEY=YOUR_API_KEY -- npx -
     "distancematrix": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@distancematrix/mcp-server"],
+      "args": ["-y", "@distancematrix-ai/mcp-server"],
       "env": { "DISTANCEMATRIX_API_KEY": "${input:distancematrix-key}" }
     }
   },
@@ -117,7 +117,7 @@ claude mcp add distancematrix --env DISTANCEMATRIX_API_KEY=YOUR_API_KEY -- npx -
   "mcpServers": {
     "distancematrix": {
       "command": "npx",
-      "args": ["-y", "@distancematrix/mcp-server"],
+      "args": ["-y", "@distancematrix-ai/mcp-server"],
       "env": { "DISTANCEMATRIX_API_KEY": "YOUR_API_KEY" }
     }
   }
