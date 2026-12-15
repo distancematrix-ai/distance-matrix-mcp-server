@@ -1,10 +1,11 @@
 {
   "name": "@distancematrix-ai/mcp-server",
-  "version": "0.2.1",
+  "mcpName": "ai.distancematrix/mcp-server",
+  "version": "0.2.2",
   "description": "Official MCP server for Distancematrix.ai: distance matrix, travel time, geocoding and reverse geocoding tools for AI agents.",
   "license": "MIT",
   "author": "Distancematrix.ai",
-  "homepage": "https://distancematrix.ai/?utm_source=mcp&utm_medium=npm",
+  "homepage": "https://distancematrix.ai/distance-matrix-mcp-server?utm_source=mcp&utm_medium=npm",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/distancematrix-ai/distance-matrix-mcp-server.git"

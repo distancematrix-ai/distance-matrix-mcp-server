@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.2.2 — 2026-12-15
+
+- Internal changes only.
+
 ## 0.2.1 — 2026-12-09
 
 - Internal changes only.
