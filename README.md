@@ -1,5 +1,7 @@
 # Distancematrix.ai MCP Server: Distance Matrix and Geocoding
 
+[![distancematrix-ai/distance-matrix-mcp-server MCP server](https://glama.ai/mcp/servers/distancematrix-ai/distance-matrix-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/distancematrix-ai/distance-matrix-mcp-server)
+
 Bring real-world location intelligence to your AI agents.
 
 The official [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for [DistanceMatrix.ai](https://distancematrix.ai/?utm_source=mcp&utm_medium=readme) gives AI assistants such as Claude, Cursor, and VS Code access to reliable travel times, distances, and geographic coordinates.
@@ -196,6 +198,10 @@ The server targets MCP protocol revision 2026-07-28 via `@modelcontextprotocol/s
 ## Privacy
 
 When you use the tools, your API key and the addresses, coordinates and travel options in your request are sent to the Distancematrix.ai API. The local MCP server does not store your API key, and its logs do not include addresses or coordinates. Distancematrix.ai processes API requests as described in the [Privacy Policy](https://distancematrix.ai/privacy).
+
+## Glama listing
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/distancematrix-ai/distance-matrix-mcp-server). There you can browse its tools, check its quality score, and test it online with the MCP Inspector before you install it.
 
 ## Useful links
 

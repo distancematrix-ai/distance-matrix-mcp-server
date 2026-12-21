@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.distancematrix/mcp-server",
+  "title": "Distance Matrix & Geocoding MCP Server",
+  "description": "Travel time, distance matrices and geocoding tools for Claude, Cursor and AI agents.",
+  "repository": {
+    "url": "https://github.com/distancematrix-ai/distance-matrix-mcp-server",
+    "source": "github"
+  },
+  "version": "0.2.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@distancematrix-ai/mcp-server",
+      "version": "0.2.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DISTANCEMATRIX_API_KEY",
+          "description": "Distancematrix.ai API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
