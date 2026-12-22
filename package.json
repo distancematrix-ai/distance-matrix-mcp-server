@@ -1,7 +1,7 @@
 {
   "name": "@distancematrix-ai/mcp-server",
   "mcpName": "ai.distancematrix/mcp-server",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Official MCP server for Distancematrix.ai: distance matrix, travel time, geocoding and reverse geocoding tools for AI agents.",
   "license": "MIT",
   "author": "Distancematrix.ai",
